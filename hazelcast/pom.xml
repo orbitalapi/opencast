@@ -690,8 +690,16 @@
                     <groupId>commons-validator</groupId>
                     <artifactId>commons-validator</artifactId>
                 </exclusion>
+                <exclusion>
+                    <groupId>org.json</groupId>
+                    <artifactId>json</artifactId>
+                </exclusion>
             </exclusions>
             <scope>compile</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.json</groupId>
+            <artifactId>json</artifactId>
         </dependency>
 
         <!-- HazelcastCommandLine dependencies - optional, packaged in server distribution -->
